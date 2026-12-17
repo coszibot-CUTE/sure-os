@@ -20,7 +20,7 @@
 
 const fs = require("fs");
 const path = require("path");
-const { login } = require("ws3-fca");
+const { login } = require("@nirzon-islam/omega-fca");
 const { createProxyManager } = require("./proxy-config");
 const botSettings = require("./bot-settings");
 const proxyManager = createProxyManager({ initialEnabled: botSettings.getProxyEnabled(), persistEnabled: botSettings.setProxyEnabled });
